@@ -1,0 +1,5 @@
+INFO: Sistem pokrenut normalno.
+WARNING: Neuspjesan pokusaj prijave sa IP 192.168.1.100
+INFO: Korisnik sedin se prijavio.
+ERROR: Greska u bazi podataka sa IP 192.168.1.100
+WARNING: Test iz Cursor-a sa IP 192.168.1.50

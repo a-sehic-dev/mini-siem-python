@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+*.db
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
