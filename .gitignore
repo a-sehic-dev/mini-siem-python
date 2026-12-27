@@ -4,6 +4,12 @@
 __pycache__/
 *.py[cod]
 *.db
+*.log
+!samples/*.log
+*.bak
+security_report.html
+demo_run/
+demo_auth.log
 .venv/
 venv/
 .idea/
